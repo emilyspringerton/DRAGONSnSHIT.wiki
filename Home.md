@@ -1,3 +1,6 @@
+密教声明寄り
+___
+
 Welcome to the DRAGONSnSHIT wiki!
 
 Got it: **Vertical Slice 0 = “Avengers-level threat is real”** — not the full live-ops machine yet, but enough that a rich guild can try to brute-force it and the game **says no** in believable, systemic ways.
