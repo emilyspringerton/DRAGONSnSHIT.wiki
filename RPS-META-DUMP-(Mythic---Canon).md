@@ -21,7 +21,7 @@ Dragons are not born as dragons.
 
 **Death is not a reset. Death is identity:**
 
-* Death subtracts XP (FFXI pain)
+* Death subtracts XP
 * Every death flips skeleton gender (subtle, mostly animation)
 * Death count becomes a flex (low = disciplined / high = survivor)
 
@@ -202,7 +202,7 @@ This is your “Fourier anti-holding-pattern” idea made playable.
 
 ---
 
-# Social Systems That Make It Stick (FFXI poison)
+# Social Systems That Make It Stick
 
 ## /check (with notice)
 
